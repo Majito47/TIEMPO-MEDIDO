@@ -1,6 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
+- https://gamma.app/docs/Evaluacion-informatica-9f8o0g9td4y5l6d
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
